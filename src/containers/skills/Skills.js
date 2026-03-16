@@ -21,9 +21,9 @@ export default function Skills() {
               <DisplayLottie animationData={codingPerson} />
             ) : (
               <img
-              alt="Developer Working"
-               src={require("../../assets/images/manWorking.png")}
-              />
+  alt="Developer Working"
+  src={require("../../assets/images/manWorking.png")}
+/>
             )}
           </div>
         </Fade>
